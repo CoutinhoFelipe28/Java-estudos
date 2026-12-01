@@ -1,17 +1,20 @@
 package desafios;
+import java.util.Scanner;
 
 public class Desafio1 {
     public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
         System.out.println("Sistema de notas");
-
-        double nota1 = 8;
-        double nota2 = 7;
-        double nota3 = 5;
-        double notatotal = (nota1 + nota2 + nota3) / 3;
-
-        if (notatotal >= 7) {
+        System.out.println("Qual foi a sua nota no 1º Bimestre?");
+        double nota1 = scanner.nextDouble();
+        System.out.println("Qual foi a sua nota no 2º Bimestre?");
+        double nota2 = scanner.nextDouble();
+        System.out.println("Qual foi a sua nota no 3º Bimestre?");
+        double nota3 = scanner.nextDouble();
+        double notamedia = (nota1 + nota2 + nota3)/3;
+        if (notamedia >= 7) {
             System.out.println("Parabéns, você foi aprovado!");
-        } else if (notatotal >= 5 && notatotal < 7) {
+        } else if (notamedia >= 5 && notamedia < 7) {
             System.out.println("Você está em recuperação!");
         }else {
             System.out.println("Você foi reprovado!");
