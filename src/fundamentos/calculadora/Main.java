@@ -1,4 +1,5 @@
-package fundamentos;
+package fundamentos.calculadora;
+
 public class Main{
     static void main(String[] args){
         Calculadora calculadora = new Calculadora();
