@@ -1,4 +1,4 @@
-package poo.entities;
+package poo.triangulo;
 
 import java.util.Scanner;
 

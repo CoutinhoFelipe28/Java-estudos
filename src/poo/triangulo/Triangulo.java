@@ -1,4 +1,4 @@
-package poo.entities;
+package poo.triangulo;
 
 public class Triangulo {
     public double a, b, c;
